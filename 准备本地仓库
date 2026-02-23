@@ -1,0 +1,19 @@
+# 进入代码目录（根据你的实际路径调整）
+cd /path/to/outputs/拼车小程序/可直接部署包/
+
+# 初始化Git仓库
+git init
+
+# 添加所有文件到暂存区
+git add .
+
+# 提交更改
+git commit -m "Initial commit: 拼车小程序后端API"
+# 添加远程仓库（将<your-username>替换为你的GitHub用户名）
+git remote add origin https://github.com/<dachexiaochengxu>/ride-sharing-api.git
+
+# 重命名主分支（如果需要）
+git branch -M main
+
+# 推送代码到GitHub
+git push -u origin main
